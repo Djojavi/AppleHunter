@@ -1,0 +1,34 @@
+{
+    "activeFile": "",
+    "expandedProjectPaths": [
+    ],
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "#edge_water_tile_anim": {
+            "dynamicWrapping": true
+        },
+        "rock_in_water-sheet.tsx": {
+            "dynamicWrapping": false
+        },
+        "sin nombre.tmx#Overworld_Tileset": {
+            "scaleInEditor": 1
+        }
+    },
+    "last.imagePath": "C:/Users/User/Desktop/EPN/26A/Juegos/Examen_JaramilloDaniel/Top_Down_Adventure_Pack_v.1.0",
+    "map.lastUsedFormat": "json",
+    "openFiles": [
+    ],
+    "project": "Ex_JD.tiled-project",
+    "property.type": "bool",
+    "recentFiles": [
+    ],
+    "tileset.embedInMap": true,
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 32,
+        "width": 32
+    },
+    "tileset.type": 0
+}

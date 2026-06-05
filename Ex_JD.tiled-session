@@ -1,0 +1,60 @@
+{
+    "activeFile": "assets/exam.json",
+    "expandedProjectPaths": [
+        ".",
+        "assets"
+    ],
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "#edge_water_tile_anim": {
+            "dynamicWrapping": true
+        },
+        "assets/exam.json": {
+            "scale": 0.5284375,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 480.662329982259,
+                "y": 319.8107628622116
+            }
+        },
+        "assets/exam.json#Overworld_Tileset": {
+            "scaleInDock": 1
+        },
+        "exam.tmj": {
+            "expandedObjectLayers": [
+                3
+            ],
+            "scale": 0.4453125,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 527.719298245614,
+                "y": 449.1228070175438
+            }
+        },
+        "exam.tmj#Overworld_Tileset": {
+            "scaleInDock": 1
+        },
+        "rock_in_water-sheet.tsx": {
+            "dynamicWrapping": false,
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "sin nombre.tmx#Overworld_Tileset": {
+            "scaleInEditor": 1
+        }
+    },
+    "last.exportedFilePath": "C:/Users/User/Desktop/EPN/26A/Juegos/Examen_JaramilloDaniel/assets",
+    "map.lastUsedExportFilter": "JSON map files (*.tmj *.json)",
+    "openFiles": [
+        "exam.tmj",
+        "assets/exam.json"
+    ],
+    "project": "Ex_JD.tiled-project",
+    "recentFiles": [
+        "exam.tmj",
+        "assets/exam.json",
+        "rock_in_water-sheet.tsx"
+    ]
+}
